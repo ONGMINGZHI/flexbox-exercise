@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product</title>
+    <style>
+        .container{
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+        h1{
+            text-align: center;
+        }
+        h2{
+            text-align: center;
+        }
+        .sidebar{
+            display: flex;
+            flex-direction: column;
+            width: 250px;
+             text-align: center;
+        }
+        .products{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px; 
+        }
+        .card{
+            width: 280px;
+            background: white;
+            border-radius: 10px;
+            margin: 20px;
+            border-radius: 20px;
+        }
+        strong{
+            color: tomato;
+        }
+        .btn {
+            display: block;
+            margin: 15px;
+            padding: 10px;
+            text-align: center;
+            background-color: #3498db;
+            color: white;
+            border-radius: 5px;
+                }
+    </style>
+</head>
+<body>
+    <h1>Our Products</h1>
+    <h2>Explore our wide range of high-quality products designed to make your life better.</h2>
+   <div class="container">
+    <div class="sidebar">
+        <h3>Filter Products</h3>
+    <div class="categories">
+        <h3>Categories</h3>
+        <label><input type="checkbox"> All Products</label><br>
+        <label><input type="checkbox"> Electronics</label><br>
+        <label><input type="checkbox">Clothing</label><br>
+        <label><input type="checkbox"> Home & Kitchen</label><br>
+        <label><input type="checkbox"> Sports & Outdoors</label><br>
+    </div>
+   <div class="Price Range">
+    <h3>Price Range</h3>
+    <label><input type="checkbox"> Under $25</label><br>
+    <label><input type="checkbox"> $ 25-$ 50 </label><br>
+    <label><input type="checkbox"> $ 51-$ 100</label><br>
+    <label><input type="checkbox"> $ 51-$ 150</label><br>
+    <label><input type="checkbox"> $ 151-$ 200</label><br>
+    <label><input type="checkbox"> $ 201-$ 250</label><br>
+
+   </div>
+   </div>
+
+   <div class="products">
+    <div class="card">
+        <img src=" https://placehold.co/300x200" alt="A placeholder image">        
+        <h3>Wireless Headphones</h3>
+        <strong>$ 130.00</strong>
+        <h4>High-quality sound with noise cancellation and long battery life.</h4>
+        <a href="#" class="btn">Add to Cart</a>
+    </div>
+     <div class="card">
+        <img src=" https://placehold.co/300x200" alt="A placeholder image">
+        <h3>Smart Watch</h3>
+        <strong>$89.99</strong>
+        <h4>Track your fitness, heart rate, and notifications on the go.</h4>
+        <a href="#" class="btn">Add to Cart</a>
+    </div>
+     <div class="card">
+        <img src=" https://placehold.co/300x200" alt="A placeholder image">
+        <h3>Running Shoes</h3>
+        <strong>$69.99</strong>
+        <h4>Comfortable and lightweight shoes designed for daily running.</h4>
+        <a href="#" class="btn">Add to Cart</a>
+    </div>
+     <div class="card">
+        <img src=" https://placehold.co/300x200" alt="A placeholder image">
+        <h3>Bluetooth Speaker</h3>
+        <strong>$29.99</strong>
+        <h4>Portable speaker with powerful sound and deep bass.</h4>
+        <a href="#" class="btn">Add to Cart</a>
+    </div>
+     <div class="card">
+        <img src=" https://placehold.co/300x200" alt="A placeholder image">
+        <h3>Desk Lamp</h3>
+        <strong>$19.99</strong>
+        <h4>Modern LED lamp with adjustable brightness levels.</h4>
+        <a href="#" class="btn">Add to Cart</a>
+    </div>
+     <div class="card">
+        <img src=" https://placehold.co/300x200" alt="A placeholder image">
+        <h3>Backpack</h3>
+        <strong>$39.99</strong>
+        <h4>Durable and spacious backpack perfect for school or travel.</h4>
+        <a href="#" class="btn">Add to Cart</a>
+    </div>
+    
+   
+</div>
+</div>
+</body>
+</html>
